@@ -1,23 +1,26 @@
+
 # Task Management Application
 
-## Thiranex EduTech LLP – Internship Task 2
+## Thiranex EduTech LLP – Full Stack Development Internship
 
 A full-stack Task Management Application developed using React.js, Node.js, Express.js, and MongoDB.
 
 ## Project Overview
 
-This application helps users manage their daily tasks. Users can register, log in, create tasks, update task details, change task status, search tasks, and delete tasks.
+The Task Management Application helps users organize and manage their daily tasks efficiently.
+
+Users can register, log in, create tasks, view tasks, edit task details, update task status, search tasks, and delete tasks.
 
 ## Technologies Used
 
-**Frontend**
+### Frontend
 - React.js
 - Vite
 - Axios
 - React Router DOM
 - CSS
 
-**Backend**
+### Backend
 - Node.js
 - Express.js
 - MongoDB
@@ -29,7 +32,7 @@ This application helps users manage their daily tasks. Users can register, log i
 
 - User Registration
 - User Login
-- Secure Authentication
+- JWT Authentication
 - Add New Tasks
 - View All Tasks
 - Edit Task Details
@@ -37,37 +40,47 @@ This application helps users manage their daily tasks. Users can register, log i
 - Delete Tasks
 - Search Tasks
 - Task Statistics Dashboard
+- MongoDB Database Integration
 
 ## Project Structure
 
 ```text
 task-management-app/
+│
 ├── frontend/
 │   ├── src/
 │   │   ├── pages/
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── Login.jsx
+│   │   │   └── Register.jsx
 │   │   ├── services/
+│   │   │   └── api.js
 │   │   ├── App.jsx
 │   │   └── index.css
 │   └── package.json
+│
 ├── backend/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
 │   ├── server.js
 │   └── package.json
-└── .gitignore
+│
+├── .gitignore
+└── README.md
 ```
 
-## How to Run the Project
+## Installation and Setup
 
-### 1. Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/laharithamminini-stack/Thiranex-Task-Management-App.git
+
 cd Thiranex-Task-Management-App
 ```
 
-### 2. Start the Backend
+### 2. Backend Setup
 
 ```bash
 cd backend
@@ -78,17 +91,17 @@ Create a `.env` file inside the backend folder:
 
 ```env
 PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/taskmanagement
+MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
 Start the backend:
 
 ```bash
-npm run dev
+npm start
 ```
 
-### 3. Start the Frontend
+### 3. Frontend Setup
 
 Open another terminal:
 
@@ -98,24 +111,39 @@ npm install
 npm run dev
 ```
 
-Open the local URL displayed in the terminal, usually:
+Open the local URL displayed in the terminal.
 
-```text
-http://localhost:5173
-```
+## Live Project Links
+
+### Live Application
+https://thiranex-task-management.vercel.app
+
+### Backend API
+https://thiranex-task-management-app.onrender.com
+
+### GitHub Repository
+https://github.com/laharithamminini-stack/Thiranex-Task-Management-App
+
+## Deployment
+
+- Frontend: Vercel
+- Backend: Render
+- Database: MongoDB Atlas
 
 ## Database
 
-MongoDB is used to store user accounts and task information.
+MongoDB Atlas is used to store user accounts and task information.
 
-## Internship
+## Internship Details
 
-Developed as part of the Full Stack Development Internship at Thiranex EduTech LLP.
+**Organization:** Thiranex EduTech LLP
+
+**Internship Domain:** Full Stack Development
+
+**Project:** Task Management Application
+
+**Task:** Internship Task 2
 
 ## Author
 
 Lahari Thamminini
-
-## GitHub Repository
-
-https://github.com/laharithamminini-stack/Thiranex-Task-Management-App
