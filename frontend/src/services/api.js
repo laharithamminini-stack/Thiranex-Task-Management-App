@@ -1,14 +1,15 @@
 
+
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: "https://thiranex-task-management-app.onrender.com/api",
   headers: {
     "Content-Type": "application/json",
   },
 });
 
-// Automatically attach login token to requests
+// Automatically attach JWT token to requests
 API.interceptors.request.use(
   (config) => {
     const token = localStorage.getItem("token");
@@ -19,7 +20,9 @@ API.interceptors.request.use(
 
     return config;
   },
-  (error) => Promise.reject(error)
+  (error) => {
+    return Promise.reject(error);
+  }
 );
 
 export default API;
